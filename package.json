@@ -13,7 +13,7 @@
     "export:mel": "node scripts/check-mel-deck.mjs && slidev export mel-mascot.md"
   },
   "dependencies": {
-    "@slidev/cli": "^52.16.0",
+    "@slidev/cli": "^53.5.0",
     "@slidev/theme-default": "latest",
     "@slidev/theme-seriph": "latest",
     "vue": "^3.5.33"

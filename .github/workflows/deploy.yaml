@@ -2,7 +2,7 @@ name: Deploy Slidev to GitHub Pages
 
 on:
   push:
-    branches: [main]
+    branches: [main, master]
   workflow_dispatch:
 
 permissions:
@@ -30,7 +30,7 @@ jobs:
       - name: Validate and build slides
         run: |
           node scripts/check-mel-deck.mjs
-          npx slidev build mel-mascot.md
+          npx slidev build mel-mascot.md --base /${{ github.event.repository.name }}/
 
       - name: Create 404 fallback
         run: cp dist/index.html dist/404.html
