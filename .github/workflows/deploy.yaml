@@ -29,9 +29,9 @@ jobs:
 
       - name: Validate and build slides
         run: |
-          node scripts/check-mel-deck.mjs
-          npx slidev build mel-mascot.md --base /${{ github.event.repository.name }}/mel-mascot/ --out dist/mel-mascot
-
+            node scripts/check-mel-deck.mjs
+            npx slidev build mel-mascot.md --base /${{ github.event.repository.name }}/
+ 
       - name: Create 404 fallback
         run: cp dist/mel-mascot/index.html dist/mel-mascot/404.html
 
