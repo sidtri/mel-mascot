@@ -6,6 +6,7 @@
     "build": "slidev build",
     "dev": "slidev --open",
     "export": "slidev export",
+    "preview": "slidev preview",
     "check:mel": "node scripts/check-mel-deck.mjs",
     "dev:mel": "node scripts/check-mel-deck.mjs && slidev mel-mascot.md",
     "build:mel": "node scripts/check-mel-deck.mjs && slidev build mel-mascot.md --out dist/mel-mascot",
