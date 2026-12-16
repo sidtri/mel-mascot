@@ -1,0 +1,23 @@
+{
+  "name": "developer-productivity",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "slidev build",
+    "dev": "slidev --open",
+    "export": "slidev export",
+    "check:mel": "node scripts/check-mel-deck.mjs",
+    "dev:mel": "node scripts/check-mel-deck.mjs && slidev mel-mascot.md",
+    "build:mel": "node scripts/check-mel-deck.mjs && slidev build mel-mascot.md --out dist/mel-mascot",
+    "export:mel": "node scripts/check-mel-deck.mjs && slidev export mel-mascot.md"
+  },
+  "dependencies": {
+    "@slidev/cli": "^52.16.0",
+    "@slidev/theme-default": "latest",
+    "@slidev/theme-seriph": "latest",
+    "vue": "^3.5.33"
+  },
+  "devDependencies": {
+    "playwright-chromium": "^1.66.0"
+  }
+}
