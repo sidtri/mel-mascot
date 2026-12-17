@@ -165,6 +165,63 @@ class: mel-deck cover-slide
 ---
 
 <div class="slide-head">
+  <div class="kicker">Status</div>
+  <h2>Hackathon Scope - Production Scope</h2>
+</div>
+
+<div class="status-grid">
+  <div class="status-col built-col">
+    <div class="col-head"><span class="status-dot green"></span><h3>Built &amp; running</h3><span class="chip built">Today</span></div>
+    <ul class="check-list">
+      <li>ESP32-S3 firmware: OLED UI, keypad input, Wi-Fi AP and local HTTP API</li>
+      <li>Embedded Schematic engine: choice, number and sort activities; hints; feedback</li>
+      <li>Security: CBOR manifest, SHA-256, A/B flash slots</li>
+      <li>Teacher/Parent mobile app: connect, register, install, progress, history</li>
+      <li>Course DAG + Bayesian mastery + next-course recommendations</li>
+      <li>Six starter courses, including maths, letters, patterns and time</li>
+      <li>Nipun Bharat recommended courses in built for class 1 child</li>
+      <li>Audio playback and voice recognition (I2S, ESP-SR, dual-core split)</li>
+      <li>Custom PCB</li>
+    </ul>
+  </div>
+  <div class="status-col next-col">
+    <div class="col-head"><span class="status-dot orange"></span><h3>Designed</h3><span class="chip next">Next</span></div>
+    <ul class="plus-list">
+      <li>Full planner: concept-level mastery, misconceptions, forgetting, rewards</li>
+      <li>Plush shell, production enclosure</li>
+      <li>local-language content and CSV session reports</li>
+      <li>Teacher/ Parent registration</li>
+      <li>AI Course generation, Certralized server</li>
+      <li>Public vs Premium courses. Affliation based</li>
+      <li>Certralized course stats, children stats, area statistics</li>
+    </ul>
+  </div>
+</div>
+
+---
+
+<div class="slide-head">
+  <div class="kicker">Product</div>
+  <h2>Hardware Architecture</h2>
+</div>
+
+<div class="media-stage">
+  <img src="./arch1.png" alt="Mel hardware structure and block diagram" />
+</div>
+---
+
+<div class="slide-head">
+  <div class="kicker">Product</div>
+  <h2>Hardware Architecture</h2>
+</div>
+
+<div class="media-stage">
+  <img src="./arch5.png" alt="Mel custom PCB prototype" />
+</div>
+
+---
+
+<div class="slide-head">
   <div class="kicker">The demo</div>
   <h2>One loop. Ten minutes. Every day.</h2>
   <p class="lede">The hackathon build runs the whole loop — from an empty device to the next-course recommendation.</p>
@@ -211,42 +268,6 @@ class: mel-deck cover-slide
 ---
 
 <div class="slide-head">
-  <div class="kicker">Status</div>
-  <h2>Hackathon Scope - Production Scope</h2>
-</div>
-
-<div class="status-grid">
-  <div class="status-col built-col">
-    <div class="col-head"><span class="status-dot green"></span><h3>Built &amp; running</h3><span class="chip built">Today</span></div>
-    <ul class="check-list">
-      <li>ESP32-S3 firmware: OLED UI, keypad input, Wi-Fi AP and local HTTP API</li>
-      <li>Embedded Schematic engine: choice, number and sort activities; hints; feedback</li>
-      <li>Security: CBOR manifest, SHA-256, A/B flash slots</li>
-      <li>Teacher/Parent mobile app: connect, register, install, progress, history</li>
-      <li>Course DAG + Bayesian mastery + next-course recommendations</li>
-      <li>Six starter courses, including maths, letters, patterns and time</li>
-      <li>Nipun Bharat recommended courses in built for class 1 child</li>
-      <li>Audio playback and voice recognition (I2S, ESP-SR, dual-core split)</li>
-      <li>Custom PCB</li>
-    </ul>
-  </div>
-  <div class="status-col next-col">
-    <div class="col-head"><span class="status-dot orange"></span><h3>Designed</h3><span class="chip next">Next</span></div>
-    <ul class="plus-list">
-      <li>Full planner: concept-level mastery, misconceptions, forgetting, rewards</li>
-      <li>Plush shell, production enclosure</li>
-      <li>local-language content and CSV session reports</li>
-      <li>Teacher/ Parent registration</li>
-      <li>AI Course generation, Certralized server</li>
-      <li>Public vs Premium courses. Affliation based</li>
-      <li>Certralized course stats, children stats, area statistics</li>
-    </ul>
-  </div>
-</div>
-
----
-
-<div class="slide-head">
   <div class="kicker">Secret sauce</div>
   <h2>The Core Architecture.</h2>
 </div>
@@ -279,6 +300,29 @@ class: mel-deck cover-slide
 </div>
 
 <div class="footer-note"><strong>Mel’s Mango Basket</strong> ships in a ~1.5 MB pack with sound included</div>
+
+---
+
+<div class="slide-head">
+  <div class="kicker">Product</div>
+  <h2>Software Architecture</h2>
+</div>
+
+<div class="media-stage">
+  <img src="./arch4.png" alt="Mel software architecture diagram" />
+</div>
+
+---
+
+<div class="slide-head">
+  <div class="kicker">Product</div>
+  <h2>Hardware Architecture</h2>
+</div>
+
+<div class="media-stage media-pair">
+  <img src="./arch2.png" alt="Mel PCB front with display" />
+  <img src="./arch3.png" alt="Mel PCB back" />
+</div>
 
 ---
 

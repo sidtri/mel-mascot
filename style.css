@@ -2384,3 +2384,31 @@ pre.tree .hl {
 .slidev-layout.mel-deck .source-list li {
   padding-left: 0;
 }
+
+/* ---------- 19. architecture image slides ---------- */
+
+.mel-deck .media-stage {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 28px;
+  height: 392px;
+  min-height: 0;
+}
+
+.mel-deck .media-stage img {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 100%;
+  border: 1.5px solid var(--line);
+  border-radius: 16px;
+  background: var(--paper);
+  box-shadow: 0 8px 24px rgba(29, 26, 22, 0.12);
+  object-fit: contain;
+}
+
+.mel-deck .media-stage.media-pair img {
+  max-width: calc(50% - 14px);
+}
