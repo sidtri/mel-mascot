@@ -33,7 +33,7 @@ class: mel-deck cover-slide
 
 <div class="slide-head">
   <div class="kicker">The gap</div>
-  <h2>Class 3 is arriving before Class 2</h2>
+  <h2>1990 ---------------------------> 2026</h2>
 </div>
 
 <div class="problem-grid">
@@ -54,7 +54,7 @@ class: mel-deck cover-slide
 </div>
 
 <div class="why-row">
-  <div class="why-item"><strong>NIPUN Bharat’s goal.</strong>Every child reading and counting by Class 3.</div>
+  <div class="why-item"><strong>From 2005 -------> 2024 ASER report with AI.</strong>Stats are almost same.</div>
 </div>
 
 <div class="takeaway-bar">The missing ingredient is not content. It is <strong>daily, patient practice at the right level.</strong></div>
@@ -63,7 +63,7 @@ class: mel-deck cover-slide
 
 <div class="slide-head">
   <div class="kicker">The market</div>
-  <h2>Education Toys. Offline Bundles & Courses</h2>
+  <h2>Categories</h2>
 </div>
 
 <div class="market-grid">
@@ -76,11 +76,11 @@ class: mel-deck cover-slide
           <path d="M24 48h16" />
         </svg>
       </div>
-      <span class="chip">Desk-bound</span>
+      <span class="chip">Toys</span>
     </div>
-    <h3>Learning laptops &amp; tablets</h3>
+    <h3>Educational Toys</h3>
     <p class="market-good"><strong>Gets right:</strong> structured lessons, a screen children recognise, parent visibility.</p>
-    <p class="market-gap"><strong>Where it stops:</strong> rigid, desk-bound and screen-first — built like a mini laptop. Another device to charge and supervise, not a companion a child carries around.</p>
+    <p class="market-gap"><strong>Where it stops:</strong> Fixed courses, Not handy, Pricey and low quality sound.</p>
   </div>
 
   <div class="market-card">
@@ -92,11 +92,11 @@ class: mel-deck cover-slide
           <circle cx="32" cy="49" r="2" fill="#1d1a16" />
         </svg>
       </div>
-      <span class="chip">Shared phone</span>
+      <span class="chip">phone</span>
     </div>
-    <h3>Phone course apps</h3>
+    <h3>Mobile Apps</h3>
     <p class="market-good"><strong>Gets right:</strong> rich, polished courses; fast updates; a familiar screen.</p>
-    <p class="market-gap"><strong>Where it stops:</strong> pure software. The child needs a shared phone, data and an adult; premium programmes add a pricey subscription.</p>
+    <p class="market-gap"><strong>Where it stops:</strong>Premium features are costly. Child easy distraction. Need good phone hardware. Not eye safe. The child needs a shared phone, data and an adult; premium programmes add a pricey subscription.</p>
   </div>
 
   <div class="market-card">
@@ -109,9 +109,9 @@ class: mel-deck cover-slide
       </div>
       <span class="chip">Watch-first</span>
     </div>
-    <h3>Video lessons</h3>
+    <h3>Video lessons - Laptops, Games</h3>
     <p class="market-good"><strong>Gets right:</strong> clear explanations; easy for a parent to press play.</p>
-    <p class="market-gap"><strong>Where it stops:</strong> a parent can press play, but watching is not practising. Thin deliberate practice, and no adaptive schedule that follows the child.</p>
+    <p class="market-gap"><strong>Where it stops:</strong>Internet. More content, Less practice. Thin deliberate practice, and no adaptive schedule that follows the child.</p>
   </div>
 </div>
 
@@ -140,27 +140,27 @@ class: mel-deck cover-slide
       <div class="point-num">01</div>
       <div>
         <h3>Offline by default</h3>
-        <p>Lessons and progress live on Mel. The child needs no phone, internet or account.</p>
+        <p>Lessons and progress live on Mascot. The child needs no phone, internet or account.</p>
       </div>
     </div>
     <div class="point">
       <div class="point-num">02</div>
       <div>
         <h3>Buttons first</h3>
-        <p>Every activity has a button path. Voice is a bonus, never a barrier.</p>
+        <p>Every activity has a button path. Voice is next.</p>
       </div>
     </div>
     <div class="point">
       <div class="point-num">03</div>
       <div>
         <h3>Built for a shared classroom</h3>
-        <p>One Mel serves 4–8 children a day, in 10–15 minute slots beside the teacher.</p>
+        <p>One Mascot serves 4–8 children a day, in 10–15 minute slots beside the teacher.</p>
       </div>
     </div>
   </div>
 </div>
 
-<div class="footer-note"><strong>Target form:</strong> plush body · face · big buttons · speaker &amp; mic. <strong>Working demonstrator today:</strong> ESP32-S3 + OLED + keypad; audio and voice are the next milestone.</div>
+<div class="footer-note"><strong>Target form:</strong> plush body · face · big buttons · speaker &amp; mic. <strong>Working demonstrator today:</strong> ESP32-S3 + OLED + keypad.</div>
 
 ---
 
@@ -174,19 +174,19 @@ class: mel-deck cover-slide
   <div class="loop-step">
     <div class="step-no">1</div>
     <h3>Switch on</h3>
-    <p>Mel wakes. An unprovisioned device shows <code>Mel-XXXX</code>, the Wi-Fi password and the app address.</p>
+    <p>Mascot wakes. An unprovisioned device shows <code>Mel-XXXX</code>, the Wi-Fi password.</p>
     <span class="chip built">Built</span>
   </div>
   <div class="loop-step">
     <div class="step-no">2</div>
     <h3>Provision</h3>
-    <p>The adult joins Mel’s local Wi-Fi, registers the child and picks the next course in the phone app.</p>
+    <p>The adult joins Mascot’s local Wi-Fi, registers the child and picks the next course in the phone app.</p>
     <span class="chip built">Built</span>
   </div>
   <div class="loop-step">
     <div class="step-no">3</div>
     <h3>Practise</h3>
-    <p>Mel shows one item at a time. The child answers with A/B cards or the number keys.</p>
+    <p>Mascot shows one item at a time. The child answers with A/B cards or the number keys.</p>
     <span class="chip built">Built</span>
   </div>
   <div class="loop-step">
@@ -236,11 +236,13 @@ class: mel-deck cover-slide
       <li>Full planner: concept-level mastery, misconceptions, forgetting, rewards</li>
       <li>Plush shell, production enclosure</li>
       <li>local-language content and CSV session reports</li>
+      <li>Teacher/ Parent registration</li>
+      <li>AI Course generation, Certralized server</li>
+      <li>Public vs Premium courses. Affliation based</li>
+      <li>Certralized course stats, children stats, area statistics</li>
     </ul>
   </div>
 </div>
-
-<div class="footer-note"><strong>Mel’s Mango Basket</strong> ships in a ~1.5 MB pack with WAVs</div>
 
 ---
 
@@ -256,11 +258,17 @@ class: mel-deck cover-slide
     <div class="sauce-tag">Schema Engine</div>
     <h3>Content | Pack Transfer</h3>
     <p>New lessons never need new firmware.</p>
+    <p>SHA256 security for wire transfer.</p>
+    <p>Course - lesson - Item (Activity, Hint, Feedback, Prompt, Audio references).</p>
+    <p>3 Activity Types. ( Number Activity - Sort Activity - Choice Activity )</p>
   </div>
   <div class="sauce-card device">
     <div class="sauce-tag">What the child touches</div>
     <h3>Handy Kid Device</h3>
-    <p>A small, deterministic player: draw, read buttons, speak, save progress. No curriculum, no scoring, no internet needed.</p>
+    <p>Player Engine. Draw, read buttons, speak, save progress. No curriculum, no scoring, no internet needed.</p>
+    <p>2 Core separation.</p>
+    <p>Partitions [Firmware] [Course Pack] [One child progress, sync, cleanup].</p>
+    <p>Continue from where its left off</p>
   </div>
   <div class="sauce-card phone">
     <div class="sauce-tag">What happens next</div>
@@ -270,13 +278,13 @@ class: mel-deck cover-slide
   </div>
 </div>
 
-<div class="takeaway-bar">The device stays small. Curriculum and teaching keep improving.</div>
+<div class="footer-note"><strong>Mel’s Mango Basket</strong> ships in a ~1.5 MB pack with sound included</div>
 
 ---
 
 <div class="slide-head">
   <div class="kicker">Learning engine</div>
-  <h2>Right level, without a dashboard on the toy.</h2>
+  <h2>In Detail Explanation.</h2>
 </div>
 
 <div class="teach-grid">
@@ -374,7 +382,7 @@ class: mel-deck cover-slide
 
 <div class="slide-head">
   <div class="kicker">Reliability · check in progress</div>
-  <h2>The hard part nobody demos: add, remove, repeat.</h2>
+  <h2>The hard part: add, remove, multiple childs. Memory management</h2>
 </div>
 
 <div class="mem-grid">
@@ -390,26 +398,18 @@ class: mel-deck cover-slide
       <span class="heap-gap" style="width:20%"></span>
       <span class="heap-used alt" style="width:16%"></span>
     </div>
-    <p class="mem-fail">Symptom: intermittent out-of-memory — the worst kind of failure for a classroom.</p>
   </div>
 
   <div class="mem-card">
     <div class="mem-head"><span class="chip built">Containment today</span><h3>Make each swap boring</h3></div>
     <ul class="tick-list">
-      <li>One process-wide Lua runtime; close it before a course swap or delete</li>
+      <li>One process-wide Schematic runtime; close it before a course swap or delete</li>
       <li>Write the <strong>inactive</strong> A/B slot; verify SHA-256; proof-load; then switch atomically</li>
       <li>Fixed C buffers for item data; compact, bounded NVS progress</li>
       <li>Whole-pack integrity check; skip per-asset hashing until audio playback exists</li>
     </ul>
   </div>
 </div>
-
-<div class="soak-bar">
-  <div class="soak-left"><span class="chip plan">Gate before pilot</span>&nbsp; <strong>Soak test — not yet claimed:</strong> 100+ cycles of install → play → sync → delete. Log free heap, largest free block, minimum heap and reset reason.</div>
-  <div class="soak-right">If it fragments: reuse one Lua state · reboot-on-activate · arena / pool allocator</div>
-</div>
-
-<div class="pattern-line">Borrowed from systems practice: A/B partitions · restart-on-update · arena allocators · bounded object pools.</div>
 
 ---
 
@@ -442,7 +442,7 @@ class: mel-deck cover-slide
       <div class="ret-card">
         <div class="ret-icon">♡</div>
         <h3>No failure state</h3>
-        <p>Try again, hint, worked example. Mel never tires, never judges, never gives up.</p>
+        <p>Try again, hint, worked example. Mascot never tires, never judges, never gives up.</p>
       </div>
     </div>
   </div>
@@ -459,31 +459,10 @@ class: mel-deck cover-slide
     </div>
     <div class="adult-metrics">
       <div class="metric"><strong>10–15</strong><span>min per child / day</span></div>
-      <div class="metric"><strong>4–8</strong><span>children per Mel / day</span></div>
+      <div class="metric"><strong>4–8</strong><span>children per Mascot / day</span></div>
     </div>
   </div>
 </div>
-
----
-
-<div class="slide-head">
-  <div class="kicker">Field research · pilot plan</div>
-  <h2>Don’t guess it works. Watch children use it.</h2>
-</div>
-
-<div class="research-grid">
-
-  <div class="methods-card">
-    <div class="methods-head"><span class="chip plan">Pilot plan</span><h3>Analysis stack</h3></div>
-    <div class="method"><strong>Bayesian hierarchical</strong><span>learning gain with small n; partial pooling across children and classrooms</span></div>
-    <div class="method"><strong>Mixed-effects</strong><span>repeated measures nested in child and classroom, adjusted for baseline</span></div>
-    <div class="method"><strong>IRT</strong><span>which items are too easy, too hard or misbehaving</span></div>
-    <div class="method"><strong>GAM / nonlinear</strong><span>dose–response: how gain curves with minutes and sessions</span></div>
-    <div class="method"><strong>Ordinal regression</strong><span>teacher and child ratings of engagement and ease</span></div>
-  </div>
-</div>
-
-<div class="footer-note"><strong>Research with children, not just on them:</strong> assent, teacher partnership, minimal local data, no cloud.</div>
 
 ---
 
@@ -548,11 +527,11 @@ class: mel-deck cover-slide
 
 <div class="why-now">
   <span class="chip cream">Why now</span>
-  <p>One Mel gives a classroom <strong>40–120 minutes of daily, patient practice</strong> — time a single teacher cannot manufacture.</p>
+  <p>One Mascot gives a classroom <strong>40–120 minutes of daily, patient practice</strong> — time a single teacher cannot manufacture.</p>
 </div>
 
 <div class="closing-line">
-  <strong>Mel never tires. Mel never judges. Mel never gives up.</strong>
+  <strong>Mascot never tires. Mascot never judges. Mascot never gives up.</strong>
   <span>Thank you · Questions?</span>
 </div>
 
@@ -702,7 +681,7 @@ class: mel-deck cover-slide
   </div>
 </div>
 
-<div class="footer-note"><strong>Every arrow is local.</strong> No cloud, no account, no child data leaving the phone and Mel.</div>
+<div class="footer-note"><strong>Every arrow is local.</strong> No cloud, no account, no child data leaving the phone and Mascot.</div>
 
 ---
 
