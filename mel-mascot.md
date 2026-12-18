@@ -111,7 +111,7 @@ class: mel-deck cover-slide
     </div>
     <h3>Video lessons - Laptops, Games</h3>
     <p class="market-good"><strong>Gets right:</strong> clear explanations; easy for a parent to press play.</p>
-    <p class="market-gap"><strong>Where it stops:</strong>Internet. More content, Less practice. Thin deliberate practice, and no adaptive schedule that follows the child.</p>
+    <p class="market-gap"><strong>Where it stops:</strong>Internet. Not understand child. More content, Less practice. Thin deliberate practice, and no adaptive schedule that follows the child.</p>
   </div>
 </div>
 
@@ -146,14 +146,14 @@ class: mel-deck cover-slide
     <div class="point">
       <div class="point-num">02</div>
       <div>
-        <h3>Buttons first</h3>
-        <p>Every activity has a button path. Voice is next.</p>
+        <h3>Understand Child Profile</h3>
+        <p>Adaptive units per children profile. Every activity comes with voice.Encourage with rewards.</p>
       </div>
     </div>
     <div class="point">
       <div class="point-num">03</div>
       <div>
-        <h3>Built for a shared classroom</h3>
+        <h3>Switch profiles | Multi Environment</h3>
         <p>One Mascot serves 4–8 children a day, in 10–15 minute slots beside the teacher.</p>
       </div>
     </div>
@@ -217,6 +217,18 @@ class: mel-deck cover-slide
 
 <div class="media-stage">
   <img src="./arch5.png" alt="Mel custom PCB prototype" />
+</div>
+
+---
+
+<div class="slide-head">
+  <div class="kicker">Product</div>
+  <h2>Hardware Architecture</h2>
+</div>
+
+<div class="media-stage media-pair">
+  <img src="./arch2.png" alt="Mel PCB front with display" />
+  <img src="./arch3.png" alt="Mel PCB back" />
 </div>
 
 ---
@@ -315,25 +327,13 @@ class: mel-deck cover-slide
 ---
 
 <div class="slide-head">
-  <div class="kicker">Product</div>
-  <h2>Hardware Architecture</h2>
-</div>
-
-<div class="media-stage media-pair">
-  <img src="./arch2.png" alt="Mel PCB front with display" />
-  <img src="./arch3.png" alt="Mel PCB back" />
-</div>
-
----
-
-<div class="slide-head">
   <div class="kicker">Learning engine</div>
   <h2>In Detail Explanation.</h2>
 </div>
 
 <div class="teach-grid">
   <div class="teach-loop">
-    <div class="teach-step"><div class="num">1</div><div><strong>Place, don’t assume.</strong> Class is a starting point. Course prerequisites and prior mastery set the entry point.</div></div>
+    <div class="teach-step"><div class="num">1</div><div><strong>Place, don’t assume.</strong> Course prerequisites and prior mastery set the entry point.</div></div>
     <div class="teach-step"><div class="num">2</div><div><strong>Practise.</strong> Short sessions. Choice cards, number entry or two-bucket sorting. A hint arrives after 5 seconds by default.</div></div>
     <div class="teach-step"><div class="num">3</div><div><strong>Respond kindly.</strong> Praise correct answers. First miss: try again. Then hint, worked example, or step down.</div></div>
     <div class="teach-step"><div class="num">4</div><div><strong>Adapt.</strong> Five correct in a row steps up. Session ≥ 80% advances; below 60% repeats; two low sessions flag the teacher.</div></div>
